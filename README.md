@@ -4,34 +4,21 @@
 
 视频为 AI 原创生成，无版权风险，可放心使用。
 
-## 效果
+## 装法：复制一句话给豆包，全自动装好
 
-- 狗脸贴满屏幕，从「里面」伸舌头舔屏，玻璃上全是水渍
-- 无缝循环播放，不影响桌面图标和正常办公
-- 免费，靠开源软件 [Lively Wallpaper](https://github.com/rocksdanister/lively) 实现
-
-## 最简单的装法：让豆包帮你装
-
-打开**豆包电脑版**，切换成**豆包工作**，把这句话发给它：
+打开**豆包电脑版**，切换成**豆包工作**，把下面这句话发给它，剩下的它全包：
 
 ```
-豆包你好，帮我部署 GitHub 上的 lizhu5366-cloud/licking-dog-wallpaper：去 Releases 下载 licking-dog-wallpaper-v1.0.zip，解压后运行里面的 setup.bat，它会自动安装 Lively 并把舔屏狗设成我的桌面动态壁纸。
+豆包你好，帮我把舔屏狗动态壁纸装好：1）到 GitHub 仓库 lizhu5366-cloud/licking-dog-wallpaper 的 Releases 下载最新的 licking-dog-wallpaper 压缩包并解压；2）帮我安装免费软件 Lively Wallpaper（微软商店或 winget 都行）；3）打开 Lively，把解压出来的 lick.mp4 设为桌面动态壁纸，循环播放、铺满全屏。全程不用问我，装好后告诉我一声就行。
 ```
 
-## 手动装法
+## 手动装法（不用豆包）
 
-1. 到本仓库 **Releases** 下载 `licking-dog-wallpaper-v1.0.zip` 并解压
-2. 双击 `setup.bat`（会自动安装 Lively Wallpaper 并设置壁纸）
-3. 如果自动设置没成功：打开 Lively Wallpaper，把 `lick.mp4` 拖进窗口，点「设为壁纸」
+1. 到本仓库 **Releases** 下载最新版压缩包并解压，里面只有 `lick.mp4`
+2. 装免费软件 **Lively Wallpaper**（微软商店搜得到）
+3. 打开 Lively，把 `lick.mp4` 拖进去，点「设为壁纸」
 
-## 文件说明
+## 说明
 
-| 文件 | 说明 |
-| --- | --- |
-| `lick.mp4` | 舔屏狗循环视频（10 秒，AI 原创生成） |
-| `setup.bat` | 一键入口，双击运行 |
-| `setup.ps1` | 一键脚本：装 Lively + 设壁纸 |
-
-## 免责声明
-
-本项目仅供娱乐与学习交流。Lively Wallpaper 为其原作者 rocksdanister 的开源作品（GPL），本仓库只是用它播放一段视频。
+- 效果靠开源软件 [Lively Wallpaper](https://github.com/rocksdanister/lively) 实现（GPL），本仓库只提供一段 10 秒循环视频。
+- 本项目仅供娱乐与学习交流。
