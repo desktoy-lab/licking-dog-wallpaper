@@ -9,7 +9,7 @@
 打开**豆包电脑版**，切换成**豆包工作**，把下面这句话发给它：
 
 ```
-豆包你好，帮我把舔屏狗动态壁纸装好：到 GitHub 仓库 desktoy-lab/licking-dog-wallpaper 的 Releases 下载最新版压缩包，解压到桌面，运行里面的「启动壁纸.bat」，让舔屏狗直接变成我的桌面壁纸。全程不用问我，装好后告诉我一声就行。
+豆包你好，帮我把舔屏狗动态壁纸装好：到 GitHub 仓库 desktoy-lab/licking-dog-wallpaper 的 Releases 下载 licking-dog-wallpaper-v2.3.zip（不要下 Source code 那个），解压到桌面，运行里面的「启动壁纸.bat」，让舔屏狗直接变成我的桌面壁纸。全程不用问我，装好后告诉我一声就行。
 ```
 
 ## 手动装法（不用豆包）
